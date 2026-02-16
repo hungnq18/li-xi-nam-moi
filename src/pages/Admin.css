@@ -1,0 +1,104 @@
+.admin-container {
+    min-height: 100vh;
+    background: #1a1a1a;
+    color: #fff;
+    padding: 2rem;
+    font-family: 'Inter', sans-serif;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #333;
+    padding-bottom: 1rem;
+}
+
+.back-link {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.admin-card {
+    background: #242424;
+    padding: 2rem;
+    border-radius: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.total-info {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.total-info span.success {
+    color: #4CAF50;
+}
+
+.total-info span.error {
+    color: #f44336;
+}
+
+.admin-prize-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.admin-prize-header {
+    display: grid;
+    grid-template-columns: 80px 1fr 120px;
+    font-weight: bold;
+    opacity: 0.7;
+    padding: 0 1rem;
+}
+
+.admin-prize-item {
+    display: grid;
+    grid-template-columns: 80px 1fr 120px;
+    align-items: center;
+    gap: 1rem;
+    background: #333;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+}
+
+.admin-prize-item input {
+    background: #444;
+    border: 1px solid #555;
+    color: #fff;
+    padding: 0.5rem;
+    border-radius: 0.3rem;
+}
+
+.admin-actions {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.save-button {
+    background: #FFD700;
+    color: #000;
+    border: none;
+    padding: 1rem 3rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.save-button:hover {
+    background: #ffea00;
+    transform: translateY(-2px);
+}
+
+.warning-text {
+    color: #f44336;
+    margin-top: 1rem;
+    font-weight: bold;
+}
